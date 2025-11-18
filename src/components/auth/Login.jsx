@@ -1,6 +1,8 @@
 import React, { useState } from 'react'
 
-const Login = () => {
+const Login = ({handleLogin}) => {
+
+    
 
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
@@ -9,6 +11,7 @@ const Login = () => {
         console.log("email:", email, "password:", password) ; 
         e.preventDefault();
         // Handle login logic here
+        handleLogin(email,password);
         setEmail("");
         setPassword("");
     }
